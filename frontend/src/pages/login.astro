@@ -1,8 +1,7 @@
 ---
+import { API_URL } from 'astro:env/server';
 import Layout from '@shared/layouts/Layout.astro';
 import LoginForm from '@modules/auth/ui/LoginForm';
-
-const apiUrl = import.meta.env.PUBLIC_API_URL ?? '';
 ---
 
 <Layout title="Iniciar sesión — Reportes Barriales">
@@ -38,7 +37,7 @@ const apiUrl = import.meta.env.PUBLIC_API_URL ?? '';
       </div>
 
       <div class="bg-chalk border border-hairline rounded-xl p-6">
-        <LoginForm client:load apiUrl={apiUrl} />
+        <LoginForm client:load apiUrl={API_URL} />
       </div>
 
       <p class="text-center text-sm text-concrete mt-4 flex flex-col gap-1">

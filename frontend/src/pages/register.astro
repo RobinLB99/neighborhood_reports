@@ -1,8 +1,7 @@
 ---
+import { API_URL } from 'astro:env/server';
 import Layout from '@shared/layouts/Layout.astro';
 import RegisterCitizenForm from '@modules/auth/ui/RegisterCitizenForm';
-
-const apiUrl = import.meta.env.PUBLIC_API_URL ?? '';
 ---
 
 <Layout title="Registro de Vecino — Reportes Barriales">
@@ -22,7 +21,7 @@ const apiUrl = import.meta.env.PUBLIC_API_URL ?? '';
       </div>
 
       <div class="bg-chalk border border-hairline rounded-xl p-6">
-        <RegisterCitizenForm client:load apiUrl={apiUrl} />
+        <RegisterCitizenForm client:load apiUrl={API_URL} />
       </div>
 
       <p class="text-center text-sm text-concrete mt-4">

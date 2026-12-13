@@ -1,8 +1,7 @@
 ---
+import { API_URL } from 'astro:env/server';
 import Layout from '@shared/layouts/Layout.astro';
 import RegisterCommitteeForm from '@modules/committee/ui/RegisterCommitteeForm';
-
-const apiUrl = import.meta.env.PUBLIC_API_URL ?? '';
 ---
 
 <Layout title="Fundar Comité — Reportes Barriales">
@@ -22,7 +21,7 @@ const apiUrl = import.meta.env.PUBLIC_API_URL ?? '';
       </div>
 
       <div class="bg-chalk border border-hairline rounded-xl p-6">
-        <RegisterCommitteeForm client:load apiUrl={apiUrl} />
+        <RegisterCommitteeForm client:load apiUrl={API_URL} />
       </div>
 
       <p class="text-center text-sm text-concrete mt-4">
