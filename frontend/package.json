@@ -14,13 +14,13 @@
     "sync-api": "openapi-typescript ../contracts/openapi.json -o ./src/shared/types/api.ts"
   },
   "dependencies": {
-    "@astrojs/preact": "^5.1.5",
+    "@astrojs/preact": "^6.1.7",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^6.4.8",
+    "astro": "^7.5.1",
     "astro-cloudinary": "^1.4.0",
     "leaflet": "^1.9.4",
     "nprogress": "^0.2.0",
-    "preact": "^10.29.8",
+    "preact": "^11.3.0",
     "tailwindcss": "^4.3.5",
     "zod": "^4.6.7"
   },
