@@ -6,6 +6,7 @@
     "packageManager": "pnpm@12.29.0",
     "scripts": {
         "dev": "tsc --watch",
+        "run:dev": "pnpm exec vercel dev --local --listen 3000",
         "test": "echo \"Error: no test specified\" && exit 1",
         "generate-docs": "tsx scripts/generate-openapi.ts --output ../contracts/openapi.json",
         "db:generate": "drizzle-kit generate",
